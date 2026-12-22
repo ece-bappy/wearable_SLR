@@ -128,5 +128,6 @@ Code (Python scripts and notebooks) is released under the MIT License, and data 
 
 ## Citation
 ```bash
-Md. Azizul Hakim Bappy, Hossen A. Mustafa. "A meta-analytical audit of robustness, reproducibility, and deployability in wearable biometric systems." *Array*, Volume 33, 2027, Article 101650. [https://doi.org/10.1016/j.array.2026.101650](https://doi.org/10.1016/j.array.2026.101650)
+Md. Azizul Hakim Bappy, Hossen A. Mustafa. "A meta-analytical audit of robustness, reproducibility, and deployability in wearable biometric systems." *Array*, Volume 33, 2027, Article 101650. 
 ```
+DOI: [https://doi.org/10.1016/j.array.2026.101650](https://doi.org/10.1016/j.array.2026.101650)
