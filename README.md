@@ -127,7 +127,6 @@ This repository is intended for research and review of wearable biometric authen
 Code (Python scripts and notebooks) is released under the MIT License, and data (extraction records, outputs, figures, Supplementary Table S1) under CC BY 4.0. See `LICENSE`.
 
 ## Citation
-
-Md. Azizul Hakim Bappy, Hossen A. Mustafa. "A meta-analytical audit of robustness, reproducibility, and deployability in wearable biometric systems." *Array*, Volume 33, 2027, Article 101650.
-
-**Paper DOI:** [https://doi.org/10.1016/j.array.2026.101650](https://doi.org/10.1016/j.array.2026.101650)
+```bash
+Md. Azizul Hakim Bappy, Hossen A. Mustafa. "A meta-analytical audit of robustness, reproducibility, and deployability in wearable biometric systems." *Array*, Volume 33, 2027, Article 101650. [https://doi.org/10.1016/j.array.2026.101650](https://doi.org/10.1016/j.array.2026.101650)
+```
